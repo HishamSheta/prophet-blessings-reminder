@@ -15,7 +15,7 @@
 
 ---
 
-People who sit at a computer for hours lose track of time. **Prophet Blessings Reminder** (صلي على النبي ﷺ) plays a short recorded salawat on the Prophet ﷺ at an interval you choose, so the reminder comes to you while you work. Set it once, and it starts quietly with Windows every day after that.
+People who sit at a computer for hours lose track of time. **Prophet Blessings Reminder** (صلي على النبي ﷺ) plays a short recorded salawat, a prayer of blessings on the Prophet ﷺ, at an interval you chooseplays a short recorded salawat on the Prophet ﷺ at an interval you choos, so the reminder comes to you while you work. Set it once, and it starts quietly with Windows every day after that.
 
 <p align="center">
   <picture>
@@ -24,7 +24,7 @@ People who sit at a computer for hours lose track of time. **Prophet Blessings R
   </picture>
 </p>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/visuals/icons/target-dark.svg"><img src="docs/visuals/icons/target-light.svg" width="22" height="22" alt=""></picture> Highlights
+## <picture></picture> Highlights
 
 <table>
 <tr>
@@ -60,12 +60,11 @@ From Windows 7 to Windows 11.
   </picture>
 </p>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/visuals/icons/grid-dark.svg"><img src="docs/visuals/icons/grid-light.svg" width="22" height="22" alt=""></picture> Features
+## <picture></picture> Features
 
 ### The reminder
 
 <p align="center"><img src="docs/visuals/screens/salawat.png" alt="The settings window" width="420"></p>
-
 
 - **Choose the interval:** type any number of minutes between reminders.
 - **Volume control** with a slider.
@@ -89,7 +88,6 @@ From Windows 7 to Windows 11.
   </picture>
 </p>
 
-
 - **Starts with Windows** automatically, if you choose, with no window popping up at startup.
 - **Lives in the system tray:** closing the window keeps it running; the tray menu opens it or exits.
 - **Only one copy runs:** opening it again brings the existing window forward.
@@ -104,7 +102,6 @@ From Windows 7 to Windows 11.
   </picture>
 </p>
 
-
 - Arabic interface in the Thmanyah typeface, included with the program, so it looks the same on every PC.
 - Dark design that sits well on any desktop.
 - Settings are saved automatically and kept after updates.
@@ -112,7 +109,7 @@ From Windows 7 to Windows 11.
 
 <p align="center"><img src="https://img.shields.io/badge/Windows-7-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 7"> <img src="https://img.shields.io/badge/Windows-10-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10"> <img src="https://img.shields.io/badge/Windows-11-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 11"></p>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/visuals/icons/layers-dark.svg"><img src="docs/visuals/icons/layers-light.svg" width="22" height="22" alt=""></picture> Built with
+## <picture></picture> Built with
 
 <p align="center">
   <picture>
@@ -121,13 +118,12 @@ From Windows 7 to Windows 11.
   </picture>
 </p>
 
-
-| Part | Technology |
-|---|---|
-| Language | Python |
-| Interface | CustomTkinter, pystray (tray icon) |
-| Sound and timing | pygame, schedule |
-| Packaging | PyInstaller, Inno Setup |
+| Part             | Technology                         |
+| ---------------- | ---------------------------------- |
+| Language         | Python                             |
+| Interface        | CustomTkinter, pystray (tray icon) |
+| Sound and timing | pygame, schedule                   |
+| Packaging        | PyInstaller, Inno Setup            |
 
 ---
 
