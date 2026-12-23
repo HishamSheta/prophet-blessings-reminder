@@ -11,7 +11,7 @@
 
 <p align="center"><b>English</b> · <a href="README.ar.md">العربية</a></p>
 
-<p align="center"><a href="#highlights">Highlights</a> · <a href="#features">Features</a> · <a href="#built-with">Built with</a></p>
+<p align="center"><a href="#-highlights">Highlights</a> · <a href="#-features">Features</a> · <a href="#-built-with">Built with</a></p>
 
 ---
 
