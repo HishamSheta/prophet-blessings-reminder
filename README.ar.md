@@ -11,7 +11,7 @@
 
 <p align="center"><a href="README.md">English</a> · <b>العربية</b></p>
 
-<p align="center" dir="rtl"><a href="#أبرز-ما-يقدّمه">أبرز ما يقدّمه</a> · <a href="#المميزات">المميزات</a> · <a href="#التقنيات">التقنيات</a></p>
+<p align="center" dir="rtl"><a href="#-أبرز-ما-يقدّمه">أبرز ما يقدّمه</a> · <a href="#-المميزات">المميزات</a> · <a href="#-التقنيات">التقنيات</a></p>
 
 <div dir="rtl">
 
