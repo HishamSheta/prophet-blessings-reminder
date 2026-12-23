@@ -15,7 +15,7 @@
 
 ---
 
-People who sit at a computer for hours lose track of time. **Prophet Blessings Reminder** (صلي على النبي ﷺ) plays a short recorded salawat, a prayer of blessings on the Prophet ﷺ, at an interval you chooseplays a short recorded salawat on the Prophet ﷺ at an interval you choos, so the reminder comes to you while you work. Set it once, and it starts quietly with Windows every day after that.
+People who sit at a computer for hours lose track of time. **Prophet Blessings Reminder** (صلي على النبي ﷺ) plays a short recorded salawat, a prayer of blessings on the Prophet ﷺ, at an interval you choose, so the reminder comes to you while you work. Set it once, and it starts quietly with Windows every day after that.
 
 <p align="center">
   <picture>
